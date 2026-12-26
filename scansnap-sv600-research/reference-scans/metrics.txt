@@ -1,0 +1,35 @@
+image=factory-a3l-color.jpg
+size=9922x7012; dpi=(600, 600)
+near_scanner/top: roi=(793,420)-(9128,2173); R_to_G_shift=(+0,+0) ncc=0.995255 zero=0.995255; B_to_G_shift=(+0,+0) ncc=0.992495 zero=0.992495; edge_median=33.560 edge_p90=58.412 edge_pixels=2352368; fringe_hp_p95=1.222
+middle: roi=(793,2454)-(9128,4557); R_to_G_shift=(+0,+0) ncc=0.995982 zero=0.995982; B_to_G_shift=(+0,+0) ncc=0.993013 zero=0.993013; edge_median=37.845 edge_p90=57.717 edge_pixels=2555751; fringe_hp_p95=1.000
+far_from_scanner/bottom: roi=(793,4838)-(9128,6591); R_to_G_shift=(+0,+0) ncc=0.868770 zero=0.868770; B_to_G_shift=(+0,+0) ncc=0.818098 zero=0.818098; edge_median=9.820 edge_p90=15.507 edge_pixels=427725; fringe_hp_p95=2.111
+
+image=factory-a4l-driver-boundary.jpg
+size=5816x2781; dpi=(300, 300)
+near_scanner/top: roi=(465,166)-(5350,862); R_to_G_shift=(+0,+0) ncc=0.997991 zero=0.997991; B_to_G_shift=(+0,+0) ncc=0.997576 zero=0.997576; edge_median=20.700 edge_p90=106.030 edge_pixels=783611; fringe_hp_p95=2.444
+middle: roi=(465,973)-(5350,1807); R_to_G_shift=(+0,+0) ncc=0.998433 zero=0.998433; B_to_G_shift=(+0,+0) ncc=0.998191 zero=0.998191; edge_median=23.297 edge_p90=110.399 edge_pixels=951245; fringe_hp_p95=2.222
+far_from_scanner/bottom: roi=(465,1918)-(5350,2614); R_to_G_shift=(+0,+0) ncc=0.997176 zero=0.997176; B_to_G_shift=(+0,+0) ncc=0.996644 zero=0.996644; edge_median=20.000 edge_p90=105.221 edge_pixels=531237; fringe_hp_p95=2.333
+
+image=factory-a4l-postprocess-from-boundary.jpg
+size=4958x7016; dpi=(600, 600)
+near_scanner/top: roi=(396,420)-(4561,2174); R_to_G_shift=(+0,+0) ncc=0.998870 zero=0.998870; B_to_G_shift=(+0,+0) ncc=0.997566 zero=0.997566; edge_median=39.538 edge_p90=60.301 edge_pixels=515951; fringe_hp_p95=1.000
+middle: roi=(396,2455)-(4561,4560); R_to_G_shift=(+0,+0) ncc=0.999083 zero=0.999083; B_to_G_shift=(+0,+0) ncc=0.998163 zero=0.998163; edge_median=41.815 edge_p90=57.866 edge_pixels=2965632; fringe_hp_p95=1.000
+far_from_scanner/bottom: roi=(396,4841)-(4561,6595); R_to_G_shift=(+0,+0) ncc=0.998725 zero=0.998725; B_to_G_shift=(+0,+0) ncc=0.996684 zero=0.996684; edge_median=39.217 edge_p90=58.257 edge_pixels=531710; fringe_hp_p95=1.000
+
+image=factory-a5l-color.jpg
+size=3494x4962; dpi=(600, 600)
+near_scanner/top: roi=(279,297)-(3214,1538); R_to_G_shift=(+0,+0) ncc=0.999159 zero=0.999159; B_to_G_shift=(+0,+0) ncc=0.998140 zero=0.998140; edge_median=43.142 edge_p90=60.671 edge_pixels=529338; fringe_hp_p95=1.000
+middle: roi=(279,1736)-(3214,3225); R_to_G_shift=(+0,+0) ncc=0.999111 zero=0.999111; B_to_G_shift=(+0,+0) ncc=0.998121 zero=0.998121; edge_median=41.934 edge_p90=58.138 edge_pixels=1546284; fringe_hp_p95=1.000
+far_from_scanner/bottom: roi=(279,3423)-(3214,4664); R_to_G_shift=(+0,+0) ncc=0.999180 zero=0.999180; B_to_G_shift=(+0,+0) ncc=0.997117 zero=0.997117; edge_median=43.028 edge_p90=60.331 edge_pixels=381607; fringe_hp_p95=1.111
+
+image=factory-bound-case-fixed-a4l-boundary.jpg
+size=5816x2781; dpi=(300, 300)
+near_scanner/top: roi=(465,166)-(5350,862); R_to_G_shift=(+0,+0) ncc=0.998023 zero=0.998023; B_to_G_shift=(+0,+0) ncc=0.997626 zero=0.997626; edge_median=20.794 edge_p90=106.429 edge_pixels=785439; fringe_hp_p95=2.333
+middle: roi=(465,973)-(5350,1807); R_to_G_shift=(+0,+0) ncc=0.998416 zero=0.998416; B_to_G_shift=(+0,+0) ncc=0.998179 zero=0.998179; edge_median=23.286 edge_p90=110.300 edge_pixels=952031; fringe_hp_p95=2.222
+far_from_scanner/bottom: roi=(465,1918)-(5350,2614); R_to_G_shift=(+0,+0) ncc=0.997171 zero=0.997171; B_to_G_shift=(+0,+0) ncc=0.996598 zero=0.996598; edge_median=20.904 edge_p90=106.143 edge_pixels=502497; fringe_hp_p95=2.333
+
+image=factory-bound-case-fixed-a4l-result.jpg
+size=4958x7016; dpi=(600, 600)
+near_scanner/top: roi=(396,420)-(4561,2174); R_to_G_shift=(+0,+0) ncc=0.998847 zero=0.998847; B_to_G_shift=(+0,+0) ncc=0.996865 zero=0.996865; edge_median=39.045 edge_p90=58.234 edge_pixels=514675; fringe_hp_p95=1.000
+middle: roi=(396,2455)-(4561,4560); R_to_G_shift=(+0,+0) ncc=0.999139 zero=0.999139; B_to_G_shift=(+0,+0) ncc=0.998233 zero=0.998233; edge_median=41.800 edge_p90=57.881 edge_pixels=2962893; fringe_hp_p95=1.000
+far_from_scanner/bottom: roi=(396,4841)-(4561,6595); R_to_G_shift=(+0,+0) ncc=0.999036 zero=0.999036; B_to_G_shift=(+0,+0) ncc=0.997782 zero=0.997782; edge_median=39.655 edge_p90=60.415 edge_pixels=537674; fringe_hp_p95=1.000

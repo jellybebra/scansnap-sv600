@@ -1,0 +1,42 @@
+{
+  "model": 6000,
+  "correctionMode": 2,
+  "opticalMode": 6,
+  "workerMode": 3,
+  "mapLines": 4700,
+  "sourceLine0": 25,
+  "sourceLine1": 4,
+  "horizontalMagnificationPercent": 0.6,
+  "secondaryMagnificationPercent": 0,
+  "arrays": {
+    "horizontal-r": {
+      "elements": 4700,
+      "file": "horizontal-r.bin",
+      "sha256": "6b2b06c0dc755df218998a14d2fc3ce71ed7181ef74fbe0945fd0b35e9c924f2"
+    },
+    "horizontal-g": {
+      "elements": 4700,
+      "file": "horizontal-g.bin",
+      "sha256": "b79f8273ca08509b3623c513178e45be7c3525a78d2a9c0fd2d403898e3a395e"
+    },
+    "horizontal-b": {
+      "elements": 4700,
+      "file": "horizontal-b.bin",
+      "sha256": "8309e896b2cca240299b5bb2ad081d321d5b7404a6a970daec5558d379bbf1b8"
+    },
+    "vertical-r": {
+      "elements": 4700,
+      "file": "vertical-r.bin",
+      "sha256": "4f88e4a0626f54ad4c9bd0f6ca91967db9c3f59abc18078564f374bce49d8ae8"
+    },
+    "vertical-g": {
+      "elements": 4700,
+      "file": null
+    },
+    "vertical-b": {
+      "elements": 4700,
+      "file": "vertical-b.bin",
+      "sha256": "f01473985ef67ea9f09246ff9e5537ee8647d21ddeb326d2fcb9ad87283444ef"
+    }
+  }
+}
